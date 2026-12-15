@@ -11,7 +11,7 @@ TypeScript / NestJS 기반 서버 개발 · 데이터 연계 · 인프라 운영
 | Language | TypeScript · JavaScript · Python · C |
 | Framework | Node.js · NestJS · Next.js |
 | Database | MySQL · PostgreSQL · Object Storage |
-| Data | Kafka · OpenSearch |
+| Data | Kafka |
 | DevOps | Docker · Kubernetes · CI/CD · AWS · NCP · Ubuntu |
 
 #### Experience

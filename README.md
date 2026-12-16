@@ -14,6 +14,10 @@ TypeScript / NestJS 기반 서버 개발 · 데이터 연계 · 인프라 운영
 | Data | Kafka |
 | DevOps | Docker · Kubernetes · CI/CD · AWS · NCP · Ubuntu |
 
+#### Algorithm
+
+[![solved.ac](https://mazassumnida.wtf/api/v2/generate_badge?boj=cjstkrak)](https://solved.ac/profile/cjstkrak)
+
 #### Experience
 
 - **코드넛** · 서버 개발자 · 2026.04 – 현재
